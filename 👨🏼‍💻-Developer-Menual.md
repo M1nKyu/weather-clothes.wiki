@@ -113,4 +113,4 @@ public class WeatherApiClient {
 ## 3. API 활용신청 및 데이터베이스 구성
 ### (1) API 활용 신청
 - [공공 데이터 포털](https://www.data.go.kr/index.do) 로그인 후 '**동네 예보**'를 검색합니다.
-- 활용 신청을 통해 인증키를 발급받게 되며, 인증키는 [프로젝트 코드]()에 입력해야 합니다.
+- 활용 신청을 통해 인증키를 발급받게 되며, 인증키는 [프로젝트 코드](https://github.com/M1nKyu/weather-clothes/wiki/%F0%9F%91%A8%F0%9F%8F%BC%E2%80%8D%F0%9F%92%BB-Developer-Menual#2-api-key-%EC%9E%85%EB%A0%A5%ED%95%98%EA%B8%B0-1)에 입력해야 합니다.

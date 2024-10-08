@@ -33,7 +33,7 @@
 - **IDE**: IntelliJ IDEA 또는 Eclipse
 - **Database**: MySQL
 
-## 2. Configuration Settings
+## 2. MySQL 설정 및 Api키 입력
 ### (1) MySQL 설정
 - **`application.properties`을 수정**:
 ```properties

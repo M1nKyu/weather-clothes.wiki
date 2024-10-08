@@ -101,7 +101,7 @@ public class WeatherApiClient {
 3. 생성한 스키마에서 Tables 메뉴를 우클릭하여 `Table Data Import Wizard`를 클릭합니다.
 4. `regionList.csv` 파일을 선택합니다.
 5. Create new table을 선택하여 테이블을 생성합니다.
-![image](https://github.com/user-attachments/assets/614f83be-dbf3-48c3-a1ab-a4b46718e28a){: width="50%" height="50%"}
+![image](https://github.com/user-attachments/assets/614f83be-dbf3-48c3-a1ab-a4b46718e28a)
 
 
 ## 3. MySQL 비밀번호 및 Api키 입력

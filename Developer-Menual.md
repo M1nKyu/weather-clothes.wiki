@@ -25,3 +25,30 @@
 - 성능 개선: `style: Improve code formatting in main.py`
 - 테스트 추가: `test: Add unit tests for weather recommendation logic`
 - 기타: `chore: Update package.json dependencies`
+
+
+# Development Setup
+## 1. 개발 환경 준비
+- **Java 17 설치**: Java 17을 다운로드하고 설치합니다. [Oracle JDK](https://www.oracle.com/java/technologies/javase-jdk17-downloads.html) 또는 [OpenJDK](https://openjdk.java.net/)
+- **IDE**: IntelliJ IDEA 또는 Eclipse
+- **Database**: MySQL
+
+## 2. Configuration Settings
+### (1) MySQL 설정
+- **`application.properties`을 수정**:
+```properties
+spring.application.name=weather-clothes
+spring.datasource.url=jdbc:mysql://localhost:3306/project_weather-clothes
+spring.datasource.username=root
+spring.datasource.password=⭐이 곳에 커넥션 비밀번호를 입력합니다.⭐
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+```
+### (2) Api Key 입력하기
+- `com/software_engineering/weather_clothes/api/WeatherApiClient.java` 파일 수정
+```java
+public class WeatherApiClient {
+    private final String serviceKey = "이 곳에 일반 인증키(Encoding)을 붙여넣습니다."; 
+    ...
+}
+```

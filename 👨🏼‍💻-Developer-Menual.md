@@ -45,6 +45,7 @@ spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
 ```
 ### (2) Api Key 입력하기
+- 사전에 [데이터 활용 신청]()을 통한 인증키 발급이 필요합니다.
 - `com/software_engineering/weather_clothes/api/WeatherApiClient.java` 파일 수정
 ```java
 public class WeatherApiClient {

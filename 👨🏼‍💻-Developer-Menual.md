@@ -72,7 +72,7 @@ public class WeatherApiClient {
 > regionList.csv 파일은 공공 데이터 포털에서 제공받은 `기상청41_단기예보 조회서비스_오픈API활용가이드_격자_위경도.xlsx`에서 필요한 데이터만 추출하였음.
 1. `regionList.csv` 파일을 다운합니다.
 2. MySQL에서 새로운 스키마를 생성합니다. (이름: `project_weather-clothes`)
-3. 새 Table을 생성합니다. (`region_list`)
+3. 아래 SQL문을 실행하여 Table을 생성합니다. (`region_list`)
 ```mysql
 CREATE TABLE IF NOT EXISTS region_list (
     id INT AUTO_INCREMENT PRIMARY KEY,

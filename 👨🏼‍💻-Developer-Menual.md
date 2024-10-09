@@ -1,4 +1,4 @@
-# 📌 **Github Message Convention**
+# 📌 Github Message Convention
 ## 1. 커밋 메시지 포맷
 - 커밋 메시지는 다음과 같은 형식을 따른다.
 

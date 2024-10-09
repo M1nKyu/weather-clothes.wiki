@@ -33,29 +33,6 @@
 - **IDE**: IntelliJ IDEA 또는 Eclipse
 - **Database**: MySQL
 
-## 2. 환경 변수 설정
-- **`application.properties`을 수정합니다.**:
-> 사전에 [데이터 활용 신청]()을 통한 인증키 발급이 필요합니다.
-```properties
-spring.application.name=weather-clothes
-
-spring.datasource.url=jdbc:mysql://localhost:3306/project_weather-clothes
-spring.datasource.username=root
-spring.datasource.password= ⭐MySQL 비밀번호 입력⭐
-spring.jpa.hibernate.ddl-auto=update
-spring.jpa.show-sql=true
-
-weather.api.key=⭐API인증키 입력⭐
-```
-### (2) Api Key 입력하기
-- 
-
-# 📌 Development Setup
-## 1. 개발 환경 준비
-- **Java 17 설치**: Java 17을 다운로드하고 설치합니다. [Oracle JDK](https://www.oracle.com/java/technologies/javase-jdk17-downloads.html) 또는 [OpenJDK](https://openjdk.java.net/)
-- **IDE**: IntelliJ IDEA 또는 Eclipse
-- **Database**: MySQL
-
 ## 2. API 활용신청 및 데이터베이스 구성
 ### (1) API 활용 신청
 - [공공 데이터 포털](https://www.data.go.kr/index.do) 로그인 후 '**동네 예보**'를 검색합니다.
@@ -79,26 +56,19 @@ CREATE TABLE IF NOT EXISTS region_list (
 4. `regionList.csv` 파일을 선택합니다.
 5. Use existing table을 선택하여 테이블을 생성합니다.
 
-
-## 3. MySQL 비밀번호 및 Api키 입력
-### (1) MySQL 설정
-- **`application.properties`파일 수정**:
+## 3. 환경 변수 설정
+- **`application.properties`을 수정합니다**:
+> 사전에 [데이터 활용 신청]()을 통한 인증키 발급이 필요합니다.
 ```properties
 spring.application.name=weather-clothes
+
 spring.datasource.url=jdbc:mysql://localhost:3306/project_weather-clothes
 spring.datasource.username=root
-spring.datasource.password=⭐이 곳에 커넥션 비밀번호를 입력합니다.⭐
+spring.datasource.password= ⭐MySQL 비밀번호 입력⭐
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
-```
-### (2) Api Key 입력하기
-- 사전에 [API 활용 신청](https://github.com/M1nKyu/weather-clothes/wiki/%F0%9F%91%A8%F0%9F%8F%BC%E2%80%8D%F0%9F%92%BB-Developer-Menual#1-api-%ED%99%9C%EC%9A%A9-%EC%8B%A0%EC%B2%AD-1)을 통한 인증키 발급이 필요합니다.
-- **`com/software_engineering/weather_clothes/api/WeatherApiClient.java`파일 수정**
-```java
-public class WeatherApiClient {
-    private final String serviceKey = "이 곳에 일반 인증키(Encoding)을 붙여넣습니다."; 
-    ...
-}
+
+weather.api.key=⭐API인증키 입력⭐
 ```
 
 # 📌 Start Application

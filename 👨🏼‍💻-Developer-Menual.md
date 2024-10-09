@@ -1,4 +1,4 @@
-# Github Message Convention
+# 📌 Github Message Convention
 ## 1. 커밋 메시지 포맷
 - 커밋 메시지는 다음과 같은 형식을 따른다.
 
@@ -27,7 +27,7 @@
 - 기타: `chore: Update package.json dependencies`
 
 
-# Development Setup
+# 📌 Development Setup
 ## 1. 개발 환경 준비
 - **Java 17 설치**: Java 17을 다운로드하고 설치합니다. [Oracle JDK](https://www.oracle.com/java/technologies/javase-jdk17-downloads.html) 또는 [OpenJDK](https://openjdk.java.net/)
 - **IDE**: IntelliJ IDEA 또는 Eclipse
@@ -84,7 +84,7 @@ public class WeatherApiClient {
 - 기타: `chore: Update package.json dependencies`
 
 
-# Development Setup
+# 📌 Development Setup
 ## 1. 개발 환경 준비
 - **Java 17 설치**: Java 17을 다운로드하고 설치합니다. [Oracle JDK](https://www.oracle.com/java/technologies/javase-jdk17-downloads.html) 또는 [OpenJDK](https://openjdk.java.net/)
 - **IDE**: IntelliJ IDEA 또는 Eclipse

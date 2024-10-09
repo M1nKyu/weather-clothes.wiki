@@ -80,7 +80,7 @@ public class WeatherApiClient {
 
 ## 3. MySQL 비밀번호 및 Api키 입력
 ### (1) MySQL 설정
-- **`application.properties`을 수정**:
+- **`application.properties`파일 수정**:
 ```properties
 spring.application.name=weather-clothes
 spring.datasource.url=jdbc:mysql://localhost:3306/project_weather-clothes
@@ -91,7 +91,7 @@ spring.jpa.show-sql=true
 ```
 ### (2) Api Key 입력하기
 - 사전에 [API 활용 신청](https://github.com/M1nKyu/weather-clothes/wiki/%F0%9F%91%A8%F0%9F%8F%BC%E2%80%8D%F0%9F%92%BB-Developer-Menual#1-api-%ED%99%9C%EC%9A%A9-%EC%8B%A0%EC%B2%AD-1)을 통한 인증키 발급이 필요합니다.
-- `com/software_engineering/weather_clothes/api/WeatherApiClient.java` 파일 수정
+- **`com/software_engineering/weather_clothes/api/WeatherApiClient.java`파일 수정**
 ```java
 public class WeatherApiClient {
     private final String serviceKey = "이 곳에 일반 인증키(Encoding)을 붙여넣습니다."; 

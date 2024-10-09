@@ -53,10 +53,6 @@ public class WeatherApiClient {
     ...
 }
 ```
-## 3. API 활용신청 및 데이터베이스 구성
-### (1) API 활용 신청
-- [공공 데이터 Github Message Convention
-
 
 # 📌 Development Setup
 ## 1. 개발 환경 준비

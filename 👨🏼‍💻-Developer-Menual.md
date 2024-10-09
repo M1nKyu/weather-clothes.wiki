@@ -72,10 +72,20 @@ public class WeatherApiClient {
 > regionList.csv 파일은 공공 데이터 포털에서 제공받은 `기상청41_단기예보 조회서비스_오픈API활용가이드_격자_위경도.xlsx`에서 필요한 데이터만 추출하였음.
 1. `regionList.csv` 파일을 다운합니다.
 2. MySQL에서 새로운 스키마를 생성합니다. (이름: `project_weather-clothes`)
-3. 생성한 스키마에서 Tables 메뉴를 우클릭하여 `Table Data Import Wizard`를 클릭합니다.
+3. 새 Table을 생성합니다. (`region_list`)
+```mysql
+CREATE TABLE IF NOT EXISTS region_list (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    region VARCHAR(20),
+    district VARCHAR(30),
+    town VARCHAR(30),
+    nx INT,
+    ny INT
+);
+```
+3. 좌측 메뉴에서 테이블명을 우클릭하여 `Table Data Import Wizard`를 클릭합니다.
 4. `regionList.csv` 파일을 선택합니다.
-5. Create new table을 선택하여 테이블을 생성합니다.
-![image](https://github.com/user-attachments/assets/614f83be-dbf3-48c3-a1ab-a4b46718e28a)
+5. Use existing table을 선택하여 테이블을 생성합니다.
 
 
 ## 3. MySQL 비밀번호 및 Api키 입력

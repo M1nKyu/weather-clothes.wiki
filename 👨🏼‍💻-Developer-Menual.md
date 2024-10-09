@@ -33,26 +33,22 @@
 - **IDE**: IntelliJ IDEA 또는 Eclipse
 - **Database**: MySQL
 
-## 2. MySQL 비밀번호 및 Api키 입력
-### (1) MySQL 설정
-- **`application.properties`을 수정**:
+## 2. 환경 변수 설정
+- **`application.properties`을 수정합니다.**:
+> 사전에 [데이터 활용 신청]()을 통한 인증키 발급이 필요합니다.
 ```properties
 spring.application.name=weather-clothes
+
 spring.datasource.url=jdbc:mysql://localhost:3306/project_weather-clothes
 spring.datasource.username=root
-spring.datasource.password=⭐이 곳에 커넥션 비밀번호를 입력합니다.⭐
+spring.datasource.password= ⭐MySQL 비밀번호 입력⭐
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
+
+weather.api.key=⭐API인증키 입력⭐
 ```
 ### (2) Api Key 입력하기
-- 사전에 [데이터 활용 신청]()을 통한 인증키 발급이 필요합니다.
-- `com/software_engineering/weather_clothes/api/WeatherApiClient.java` 파일 수정
-```java
-public class WeatherApiClient {
-    private final String serviceKey = "이 곳에 일반 인증키(Encoding)을 붙여넣습니다."; 
-    ...
-}
-```
+- 
 
 # 📌 Development Setup
 ## 1. 개발 환경 준비

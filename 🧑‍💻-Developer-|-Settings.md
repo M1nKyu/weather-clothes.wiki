@@ -26,6 +26,7 @@
 - 테스트 추가: `test: Add unit tests for weather recommendation logic`
 - 기타: `chore: Update package.json dependencies`
 
+# 📌 Branch 
 
 # 📌 Development Setup
 ## 1. 개발 환경 준비

@@ -45,8 +45,14 @@ weather.api.key=⭐API인증키 입력⭐
 # 📌 Start Application
 ## 1. 애플리케이션 실행하기
 - `WeatherClothesApplication.java` 를 실행합니다.
-## 2. 기상청 API 정상 작동 확인하기
+#### 2. 기상청 API 정상 작동 확인하기
 1. 애플리케이션을 실행합니다.
-2. POSTMAN을 사용하여 `http://localhost:8080/weather?nx=X좌표&ny=Y좌표`를 전달합니다. (X좌표, Y좌표는 region_list에 존재해야 합니다.)
-3. 성공 시 `Weather data successfully stored!` 라는 문구를 확인할 수 있으며, `weather_data`테이블에 응답받은 데이터가 저장됩니다.
+2. POSTMAN에서 아래와 같이 설정하여 요청합니다.
+	1. POST 방식: `http://localhost:8080/weather/fetchData`
+	2. 쿠키 설정: 
+		1. `localhost`를 이름으로 도메인 추가
+		2. 도메인에 두 쿠키 추가 (userNx, userNy) 
+			- 예시(userNx): `userNx=65; Path=/; Expires=Tue, 04 Nov 2025 05:07:38 GMT;` 
+	3. 쿠키 저장 후 Send 합니다.
+1. 성공 시 `Weather data successfully stored!` 라는 문구를 확인할 수 있으며, `weather_data`테이블에 응답받은 데이터가 저장됩니다. 
 

@@ -1,15 +1,15 @@
 # 📌 Code Description
 ```
-- T1H	기온	℃	10
-- RN1	1시간 강수량	범주 (1 mm)	8
-- SKY	하늘상태	코드값	4
-- UUU	동서바람성분	m/s	12
-- VVV	남북바람성분	m/s	12
-- REH	습도	%	8
-- PTY	강수형태	코드값	4
-- LGT	낙뢰	kA(킬로암페어)	4
-- VEC	풍향	deg	10
-- WSD	풍속	m/s	10
+- T1H	기온	℃	
+- RN1	1시간강수량	범주 (1 mm)
+- SKY	하늘상태	
+- UUU	동서바람성분	m/s	
+- VVV	남북바람성분	m/s
+- REH	습도	%
+- PTY	강수형태	
+- LGT	낙뢰	kA(킬로암페어
+- VEC	풍향	de
+- WSD	풍속	m/s	
 
 - 하늘상태 (SKY)
 	- 맑음: 0 ~ 5

@@ -1,4 +1,4 @@
-# 📌 코드값
+# 📌 Code Description
 ```
 - T1H	기온	℃	10
 - RN1	1시간 강수량	범주 (1 mm)	8
